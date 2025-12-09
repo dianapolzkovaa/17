@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace LR_17_1
+namespace ConsoleApp177
 {
     internal class Program
     {
